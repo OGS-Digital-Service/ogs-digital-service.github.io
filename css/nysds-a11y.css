@@ -131,6 +131,30 @@
     margin: 0 auto;
 }
 
+.nysds-a11y-textarea h1 {
+    font-size: 2.8rem;
+}
+
+.nysds-a11y-textarea h2 {
+    font-size: 2.1rem;
+}
+
+.nysds-a11y-textarea h3 {
+    font-size: 1.9rem;
+}
+
+.nysds-a11y-textarea h4 {
+    font-size: 1.65rem;
+}
+
+.nysds-a11y-textarea h5 {
+    font-size: 1.3rem;
+}
+
+.nysds-a11y-textarea h6 {
+    font-size: 1.1rem;
+}
+
 .sr-only {
     position: absolute;
     width: 1px;
