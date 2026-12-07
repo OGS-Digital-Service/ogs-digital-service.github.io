@@ -187,6 +187,10 @@
     white-space: normal;
 }
 
+.map-nys {
+    width: 75%;
+}
+
 @media (min-width: 1024px) {
     .nysds-a11y-document {
         max-width: 80%;
