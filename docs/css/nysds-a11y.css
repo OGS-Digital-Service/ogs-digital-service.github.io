@@ -191,6 +191,30 @@
     width: 75%;
 }
 
+
+.nysds-a11y-table {
+    max-width: 750px;
+    overflow-x: auto;
+}
+
+.nysds-a11y-main table {
+    border-spacing: 0px;
+    border: 1px solid #000;
+}
+
+.nysds-a11y-main td {
+    border: 1px solid #000;
+    padding: 10px;
+    text-align: center;
+}
+
+.nysds-a11y-main th {
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+
+
 @media (min-width: 1024px) {
     .nysds-a11y-document {
         max-width: 80%;
